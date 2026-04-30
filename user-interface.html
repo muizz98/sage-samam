@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Interface Development</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body class="profile">
+    <!------------------header section---------------------->
+    <header>
+        <a href="#home"><img src="./images/logo.png" alt=""></a>
+        <div class="navmenu" id="navmenu">
+            <i class="bx bx-x" onclick="closemenu()"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class="bx bx-menu" onclick="openmenu()"></i>
+    </header>
+
+    <!------------------user-interface section---------------------->
+    <section class="interface" id="interface">
+        <div class="interface-content">
+            <h1>User <span>Interface</span> development</h1>
+            <p>
+                User interface (UI) development is the process of designing and implementing the visual, 
+                interactive elements—such as layouts, buttons, and animations—that users interact with on digital products. It bridges user needs with technical functionality to create intuitive, responsive experiences. 
+                Key steps include research, prototyping, and coding (HTML/CSS/JS) to build accessible, consistent interfaces.
+            </p>
+            <a href="index.html" class="btn">Go back 🏡</a>
+        </div>
+    </section>
+    
+
+    <!---------------------------footer section-------------------------->
+    <!--
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design with <i class="bx bx-heart"></i> By mu'izz</p>
+        </div>
+        <div class="move-up">
+            <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+    -->
+
+    <!---------------JS for toggle menu-------------->
+    <script>
+        var navmenu = document.getElementById("navmenu");
+
+        function openmenu(){
+            navmenu.style.right = "0";
+        }
+
+        function closemenu(){
+            navmenu.style.right = "-200px";
+        }
+    </script>
+
+</body>
+</html>

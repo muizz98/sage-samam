@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About-Me</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body class="profile">
+    <!------------------header section---------------------->
+    <header>
+        <a href="#"><img src="./images/logo.png" alt=""></a>
+        <div class="navmenu" id="navmenu">
+            <i class="bx bx-x" onclick="closemenu()"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class="bx bx-menu" onclick="openmenu()"></i>
+    </header>
+
+    <!------------------about-me section---------------------->
+    <section class="me">
+        <div class="me-content">
+            <h1>This is <span>Me 😎</span></h1>
+            <p>
+                So basically, my name is abdool mu'izz, i am a muslim, a tech lover, an optimist, 
+                a student and a footballer by profession as well and so much more i'm yet
+                to figure out. I have been on this space (coding) all day trying to
+                explore more about this technologiaa😂 space and the more i explore the more 
+                i cherished every moment about this space. its so cool and stupendous🎉🍾. 
+                Please beautiful people, do explore more on this design i just concluded🙏🙏🙏. 
+            </p>
+            <a href="index.html" class="btn">Go back 🏡</a>
+        </div>
+    </section>
+
+
+    <!---------------------------footer section-------------------------->
+    <!--
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design with <i class="bx bx-heart"></i> By mu'izz</p>
+        </div>
+        <div class="move-up">
+            <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+    -->
+
+    <!---------------JS for toggle menu-------------->
+    <script>
+        var navmenu = document.getElementById("navmenu");
+
+        function openmenu(){
+            navmenu.style.right = "0";
+        }
+
+        function closemenu(){
+            navmenu.style.right = "-200px";
+        }
+    </script>
+
+</body>
+</html>

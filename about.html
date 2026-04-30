@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body>
+    <!------------------header section---------------------->
+    <header>
+        <a href="#home"><img src="./images/logo.png" alt=""></a>
+        <div class="navmenu" id="navmenu">
+            <i class="bx bx-x" onclick="closemenu()"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class="bx bx-menu" onclick="openmenu()"></i>
+    </header>
+
+    <!--------------- sub-header section------------->
+    <section class="sub-header" id="sub-header">
+        <h1>About <span>Me</span></h1>
+    </section>
+
+    <!------------------about section---------------------->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="./images/premium_vector.png" alt="">
+        </div>
+        <div class="about-text">
+            <h4><span>I'm a</span> Frontend Developer</h4>
+            <p>I am a professional who creates the user-facing portion of websites and 
+                web applications, everything that users see, click, and interact with. They turn design concepts into functional, interactive digital experiences using 
+                a combination of programming languages, design skills and technical tools</p>
+            <a href="#" class="btn" onclick="window.open('mailto:abdulmuizzsaliu@gmail.com?')";>Let's talk</a>
+        </div>
+    </section>
+
+    <section class="others" id="others">
+        <div class="sub-text-title">
+            <h2>Why <span>Me?</span></h2>
+        </div>
+        <div class="others-img">
+            <img src="./images/pc2.jpeg" alt="">
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3><span>As</span> a Frontend Developer</h3>
+            <p>
+                - Ensuring websites are usable by people with disabilities. <br><br>
+                - We bridge the gap between design and technology, utilizing tools like CSS preprocessors (SASS), build tools (Webpack), and version control (Git).<br><br>
+                - Our custom front-end development services will help create a platform that can scale as you grow.
+            </p>
+        </div>
+        <div>
+            <a href="https://wa.me/+2349064615996" target="_blank" class="btn">Hire Me</a>
+        </div>
+    </section>
+  
+    <!---------------------------footer section-------------------------->
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design with <i class="bx bx-heart"></i> By mu'izz</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+
+    <!---------------JS for toggle menu-------------->
+    <script>
+        var navmenu = document.getElementById("navmenu");
+
+        function openmenu(){
+            navmenu.style.right = "0";
+        }
+
+        function closemenu(){
+            navmenu.style.right = "-200px";
+        }
+    </script>
+
+</body>
+</html>

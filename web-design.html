@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body class="profile">
+    <!------------------header section---------------------->
+    <header>
+        <a href="#"><img src="./images/logo.png" alt=""></a>
+        <div class="navmenu" id="navmenu">
+            <i class="bx bx-x" onclick="closemenu()"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class="bx bx-menu" onclick="openmenu()"></i>
+    </header>
+
+    <!------------------web-design section---------------------->
+    <section class="interface">
+        <div class="interface-content">
+            <h1>Responsive <span>Web </span>Design</h1>
+            <p>
+                Responsive web design (RWD) or responsive design is an approach to 
+                web design that aims to make web pages render well on a variety of devices and 
+                window or screen sizes from minimum to maximum 
+                display size to ensure usability and satisfaction.
+            </p>
+            <a href="index.html" class="btn">Go back 🏡</a>
+        </div>
+    </section>
+
+    <!---------------------------footer section-------------------------->
+    <!--
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design with <i class="bx bx-heart"></i> By mu'izz</p>
+        </div>
+        <div class="move-up">
+            <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+    -->
+
+    <!---------------JS for toggle menu-------------->
+    <script>
+        var navmenu = document.getElementById("navmenu");
+
+        function openmenu(){
+            navmenu.style.right = "0";
+        }
+
+        function closemenu(){
+            navmenu.style.right = "-200px";
+        }
+    </script>
+
+</body>
+</html>
